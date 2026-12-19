@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2026-12-19T15:50:00+07:00",
+    "agent": {
+      "id": "001",
+      "name": "perimeter-fw-ids-01"
+    },
+    "rule": {
+      "id": "100901",
+      "level": 14,
+      "description": "ML IDS Alert: PortScan detected on port 9002",
+      "mitre": {
+        "id": [
+          "T1046",
+          "T1595.001"
+        ],
+        "tactic": [
+          "Discovery",
+          "Reconnaissance"
+        ],
+        "technique": [
+          "Network Service Discovery",
+          "Active Scanning"
+        ]
+      }
+    },
+    "data": {
+      "flow_id": 190185,
+      "dst_port": 9002,
+      "flow_duration": 42.0,
+      "total_fwd_packets": 1.0,
+      "flow_bytes_per_sec": 142857.1429,
+      "confidence_score": 1.0,
+      "severity": "CRITICAL"
+    }
+  },
+  {
+    "timestamp": "2026-12-19T15:50:00+07:00",
+    "agent": {
+      "id": "001",
+      "name": "perimeter-fw-ids-01"
+    },
+    "rule": {
+      "id": "100901",
+      "level": 14,
+      "description": "ML IDS Alert: PortScan detected on port 49163",
+      "mitre": {
+        "id": [
+          "T1046",
+          "T1595.001"
+        ],
+        "tactic": [
+          "Discovery",
+          "Reconnaissance"
+        ],
+        "technique": [
+          "Network Service Discovery",
+          "Active Scanning"
+        ]
+      }
+    },
+    "data": {
+      "flow_id": 142215,
+      "dst_port": 49163,
+      "flow_duration": 54.0,
+      "total_fwd_packets": 1.0,
+      "flow_bytes_per_sec": 148148.1481,
+      "confidence_score": 1.0,
+      "severity": "CRITICAL"
+    }
+  }
+]
